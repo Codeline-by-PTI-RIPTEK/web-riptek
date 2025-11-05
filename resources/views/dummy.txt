@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About RISTEK Page</title>
+    
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Memuat font Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Menerapkan font Inter sebagai default -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Opsi: Menambahkan pola latar belakang bintang/sparkle yang samar */
+        .hero-bg-pattern {
+            background-color: #6d28d9; /* Ini adalah bg-violet-700 */
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(255,255,255,0.05) 2%, transparent 10%),
+                radial-gradient(circle at 75% 75%, rgba(255,255,255,0.05) 2%, transparent 10%),
+                radial-gradient(circle at 10% 80%, rgba(255,255,255,0.03) 1%, transparent 5%),
+                radial-gradient(circle at 80% 15%, rgba(255,255,255,0.03) 1%, transparent 5%);
+        }
+    </style>
+</head>
+<body class="bg-white font-sans antialiased">
+
+    <!-- 1. Navbar (Sesuai permintaan Anda) -->
+    <!-- Saya menambahkan shadow-sm untuk sedikit pemisah -->
+    <nav class="sticky top-0 z-30 bg-white w-full shadow-sm">
+        <div class="container mx-auto px-6 lg:px-12 py-5 flex justify-between items-center">
+            <!-- Logo dan Hashtag -->
+            <div class="flex items-center space-x-2">
+                <span class="text-4xl font-extrabold text-violet-700">R</span>
+                <div>
+                    <div class="font-bold text-base text-gray-900 leading-tight">RISTEK FASILKOM UI</div>
+                    <div class="text-xs text-gray-500 font-medium">#BEYONDBOUNDARIES</div>
+                </div>
+            </div>
+            
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex items-center space-x-10">
+                <a href="#" class="text-gray-600 hover:text-violet-700 transition-colors">Home</a>
+                <!-- Menandai 'About Us' sebagai halaman aktif -->
+                <a href="#" class="text-violet-700 font-semibold transition-colors">About Us</a>
+                <a href="#" class="text-gray-600 hover:text-violet-700 transition-colors">Events</a>
+                <a href="#" class="text-gray-600 hover:text-violet-700 transition-colors">Portfolio</a>
+                <div class="flex items-center space-x-4">
+                    <a href="#"
+                        class="text-violet-700 border border-violet-700 rounded-lg px-5 py-2.5 text-sm font-semibold hover:bg-violet-50 transition-colors">
+                        Partner With Us
+                    </a>
+                    <a href="#"
+                        class="text-white bg-violet-700 rounded-lg px-5 py-2.5 text-sm font-semibold hover:bg-violet-800 transition-colors shadow-md shadow-violet-200">
+                        Register As Client
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Tombol Menu Mobile -->
+            <div class="md:hidden">
+                <button class="text-gray-800" aria-label="Toggle mobile menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative">
+        
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-r from-purple-700 to-indigo-700 text-white pt-24 pb-40 overflow-hidden">
+            <!-- Elemen Dekoratif Sparkle -->
+            <div class="sparkle opacity-50" style="width: 80px; height: 80px; top: 10%; left: 15%;"></div>
+            <div class="sparkle opacity-50" style="width: 40px; height: 40px; top: 20%; right: 10%;"></div>
+            <div class="sparkle opacity-50" style="width: 60px; height: 60px; bottom: 10%; left: 5%;"></div>
+            <div class="sparkle opacity-50" style="width: 100px; height: 100px; bottom: 20%; right: 20%;"></div>
+
+            <div class="container mx-auto px-6 max-w-7xl relative z-10">
+                <div class="flex flex-col md:flex-row items-center gap-16">
+                    
+                    <!-- Konten Kiri -->
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                            About RISTEK
+                        </h1>
+                        <p class="text-lg text-indigo-100 mb-10 max-w-xl">
+                            The biggest and coolest IT student organization in Indonesia. RISTEK is an independent organization operated by the students of the Faculty of Computer Science Universitas Indonesia that aims to cultivate students' interests in the fields of science and technology.
+                        </p>
+                        <a href="#" class="inline-block bg-white text-indigo-700 font-semibold px-8 py-3 rounded-lg shadow-md hover:bg-gray-100 transition-colors text-lg">
+                            SIGs and Divisions
+                        </a>
+                    </div>
+                    
+                    <!-- Konten Kanan (Logo) -->
+                    <div class="md:w-1/2 flex justify-center">
+                        <div class="bg-white rounded-3xl shadow-2xl p-8 lg:p-12 transform lg:rotate-6 transition-transform hover:rotate-0">
+                        <!-- Logo 'R' besar, meniru gaya navbar -->
+                        <span class="text-9xl lg:text-[10rem] font-extrabold text-violet-700 select-none">R</span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Section -->
+        <section class="relative bg-white pt-24 pb-20 -mt-24 rounded-t-3xl md:rounded-t-[4rem] shadow-lg">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="flex flex-col md:flex-row items-start gap-6">
+                    <!-- Ikon -->
+                    <div class="flex-shrink-0 p-3 bg-purple-100 rounded-xl">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <!-- Teks -->
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">
+                            RISTEK Vision
+                        </h2>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            RISTEK Fasilkom UI is an independent and inclusive technological powerhouse dedicated to internal empowerment, meaningful collaborations, positive societal impact, and fostering innovation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Placeholder untuk sisa konten -->
+        <section class="bg-gray-100 py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-2xl font-semibold text-gray-700">Konten Selanjutnya di Sini...</h2>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. Footer Sederhana -->
+    <footer class="bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12 py-10 text-center text-gray-500 text-sm">
+            © 2025 RISTEK Fasilkom UI. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
